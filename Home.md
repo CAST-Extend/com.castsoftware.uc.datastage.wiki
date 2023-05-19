@@ -177,6 +177,4 @@ none
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
 ## Version 1.0.3 Release Notes
-NA
-## Version 1.0.4 Release Notes
 Updated to make it compatible with AIP Console.
