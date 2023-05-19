@@ -26,12 +26,12 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extenstion for IBM Data Stage.
+This is an extension for **IBM DataStage**, aka **IBM WebSphere DataStage**, aka **IBM InfoSphere DataStage**.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 The Extension should be used in the following situations:
-AI Admins who need to analyze applications which use IBM InfoSphere DataStage ETL script tool. This is IBM Information Platforms Solutions suite. It uses a graphical notation to construct data integration solutions and is available in various versions such as the Server Edition, the Enterprise Edition, and the MVS Edition. If your application contains IBM InfoSphere DataStage ETL script  source code and you want to view these object types and their links with other objects, then you should install this extension.
+AI Admins who need to analyze applications which use IBM InfoSphere DataStage ETL tool. This is IBM Information Platforms Solutions suite. It uses a graphical notation to construct data integration solutions and is available in various versions such as the Server Edition, the Enterprise Edition, and the MVS Edition. If your application contains IBM InfoSphere DataStage ETL source code and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
 - Function Point Counting
@@ -57,7 +57,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-Add analysis unit for Data stage technology.
+Add analysis unit for DataStage language.
 
 <a name="operation"></a>
 # Operation instructions
@@ -95,14 +95,14 @@ In case of UA/UI, the Extension is extending technology coverage for CAST opera
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| Datastage  | *.dsx   | Mandatory   | DataStage repository export. Please note this export can be also be XML export (extension .xml), but not accepted by the UI configuration   |
+| Datastage  | *.dsx   | Mandatory   | DataStage repository export. Please note the XML export (extension .xml) is NOT accepted by this extension |
 
 
 
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Datastage from the technology list.
+Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Datastage from the language list.
 
 <a name="checks"></a>
 
@@ -141,7 +141,6 @@ After analysis, you should get the list of all object types in module section. T
 * DataStage DB File OPS
 * DataStage File Access
 * DataStage JOB
-* Enlighten DataStage
 
 This translates to the following in CAST Enlighten:
 
@@ -177,4 +176,4 @@ none
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
 ## Version 1.0.3 Release Notes
-Updated to make it compatible with AIP Console.
+* Updated to make it compatible with AIP Console
