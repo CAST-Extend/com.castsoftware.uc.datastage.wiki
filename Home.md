@@ -175,5 +175,6 @@ none
 * Initial version created by Cast User Community.
 ## Version 1.0.1 Release Notes
 * Refined many patterns, created new objects and made it working!
-## Version 1.0.3 Release Notes
+
+## Version 1.3.3 Release Notes
 * Updated to make it compatible with AIP Console
