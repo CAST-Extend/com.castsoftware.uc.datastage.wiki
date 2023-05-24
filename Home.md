@@ -178,3 +178,6 @@ none
 
 ## Version 1.3.3 Release Notes
 * Updated to make it compatible with AIP Console
+
+## Version 1.3.4 Release Notes
+* fixed issue with deploy folder
