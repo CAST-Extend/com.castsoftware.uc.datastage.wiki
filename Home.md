@@ -154,6 +154,7 @@ NA
 # Sample graphical view in Enlighten
 ![UnknownDatastagejob](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.datastage/main/unknowndatastagejob.JPG) 
 ![datastagetocobolcopybook](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.datastage/main/jcltodatastage.JPG)
+![datastagetodatabase](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.datastage/main/datastage_database.JPG)
 
 <a name="rules"></a>
 # List of quality rules
