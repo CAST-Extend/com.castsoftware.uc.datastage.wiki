@@ -152,7 +152,8 @@ NA
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
-NA
+[UnknownDatastagejob](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.datastage/main/unknowndatastagejob.JPG) 
+[datastagetocobolcopybook](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.datastage/main/jcltodatastage.JPG)
 
 <a name="rules"></a>
 # List of quality rules
