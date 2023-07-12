@@ -141,6 +141,7 @@ After analysis, you should get the list of all object types in module section. T
 * DataStage DB File OPS
 * DataStage File Access
 * DataStage JOB
+* Unknown DataStage JOB
 
 This translates to the following in CAST Enlighten:
 
