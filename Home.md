@@ -181,3 +181,8 @@ none
 
 ## Version 1.3.4 Release Notes
 * fixed issue with deploy folder
+
+## Version 1.3.5 Release Notes
+* JCL to datastage is supported.
+* Datastage to cobol is supported.
+* Datastage to Database is supported.
