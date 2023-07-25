@@ -189,3 +189,6 @@ none
 * JCL to datastage is supported.
 * Datastage to cobol is supported.
 * Datastage to Database is supported.
+
+## Version 1.3.8 Release Notes
+updated preprocessor
